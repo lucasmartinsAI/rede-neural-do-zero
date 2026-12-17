@@ -47,4 +47,4 @@ o plano com retas, e a rede curva as fronteiras para acompanhar cada braço da e
 
 ---
 
-Código para estudo e portfólio. © 2026, todos os direitos reservados.
+Licença MIT: pode estudar, copiar e reutilizar, mantendo o aviso de autoria. Veja `LICENSE`.
